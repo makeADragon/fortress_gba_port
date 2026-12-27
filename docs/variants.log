@@ -1,0 +1,59 @@
+stage 0 theme index 0 docs/screenshots/map-0.png
+special B -> phase 2 ammo 1
+stage 1 theme index 1 docs/screenshots/map-1.png
+stage 2 theme index 2 docs/screenshots/map-2.png
+stage 3 theme index 3 docs/screenshots/map-3.png
+{
+  "stages": [
+    {
+      "index": 0,
+      "name": "Moonlit Ruins",
+      "stage_pref_readback": 0,
+      "frame_pixel": [
+        0,
+        8,
+        24
+      ],
+      "unique_colors": 2558
+    },
+    {
+      "index": 1,
+      "name": "Sunset Mesa",
+      "stage_pref_readback": 1,
+      "frame_pixel": [
+        0,
+        8,
+        24
+      ],
+      "unique_colors": 1951
+    },
+    {
+      "index": 2,
+      "name": "Star Bridge",
+      "stage_pref_readback": 2,
+      "frame_pixel": [
+        0,
+        8,
+        24
+      ],
+      "unique_colors": 1785
+    },
+    {
+      "index": 3,
+      "name": "Crimson Peaks",
+      "stage_pref_readback": 3,
+      "frame_pixel": [
+        0,
+        8,
+        24
+      ],
+      "unique_colors": 2492
+    }
+  ],
+  "special_b": {
+    "phase": 2,
+    "ammo_before": 2,
+    "ammo_after": 1,
+    "launched": true
+  }
+}

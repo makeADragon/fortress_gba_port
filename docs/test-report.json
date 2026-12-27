@@ -1,0 +1,39 @@
+{
+  "result": "VICTORY",
+  "wins": 1,
+  "rounds": [
+    {
+      "round": 1,
+      "wind": 6,
+      "aim": [
+        45,
+        55
+      ],
+      "rival_hp": 66,
+      "player_hp": 97,
+      "made_hit": true
+    },
+    {
+      "round": 2,
+      "wind": 8,
+      "aim": [
+        45,
+        55
+      ],
+      "rival_hp": 24,
+      "player_hp": 65,
+      "made_hit": true
+    },
+    {
+      "round": 3,
+      "wind": 4,
+      "aim": [
+        45,
+        55
+      ],
+      "rival_hp": 0,
+      "player_hp": 23,
+      "made_hit": true
+    }
+  ]
+}

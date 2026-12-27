@@ -1,0 +1,50 @@
+{
+  "rgb555": "BGR555 little endian; 0xFFFF transparent in RGBA sprites",
+  "screens": {
+    "title": "FDB36700",
+    "select": "FDC210AC",
+    "challenger": "FDBB3AB8",
+    "gameover": "FDDB77F0",
+    "victory": "FDE075D8"
+  },
+  "hud": "FDAB6DD8 downscaled 240x42",
+  "icons": {
+    "template": "FDC210AC",
+    "count": 12,
+    "w": 38,
+    "h": 35
+  },
+  "rocket": {
+    "id": "FDE648E4",
+    "frames": 1,
+    "w": 50,
+    "h": 19
+  },
+  "explosion": {
+    "id": "FE49711C",
+    "frames": 18,
+    "tight_per_frame": true
+  },
+  "stages": [
+    [
+      "Moonlit Ruins",
+      "FD525D98",
+      "FD0D8B38"
+    ],
+    [
+      "Sunset Mesa",
+      "FD73C3B0",
+      "FD00B8E0"
+    ],
+    [
+      "Star Bridge",
+      "FD68A1A8",
+      "FD0575D8"
+    ],
+    [
+      "Crimson Peaks",
+      "FD30F780",
+      "FD00B8E0"
+    ]
+  ]
+}

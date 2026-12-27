@@ -1,0 +1,10 @@
+{
+  "frames_inspected": 120,
+  "complete_battle_frames": 120,
+  "partial_or_mismatched_frames": 0,
+  "distinct_frame_hashes": 1,
+  "golden_frame_sha256": "97273a5622ef5f81fdddcedb6e85f80ca77b39379d31fc7c11bdb42c8d7192ff",
+  "player_zone_unique_colors": 245,
+  "rival_zone_unique_colors": 143,
+  "passed": true
+}

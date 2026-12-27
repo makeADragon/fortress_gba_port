@@ -1,0 +1,6 @@
+arm-none-eabi-gcc -mcpu=arm7tdmi -marm -O2 -Wall -Wextra -Wno-unused-function -ffreestanding -fno-pic -fno-pie -fno-stack-protector -fno-builtin -Isrc -c src/main.c -o build/main.o
+arm-none-eabi-gcc -mcpu=arm7tdmi -marm -O2 -Wall -Wextra -Wno-unused-function -ffreestanding -fno-pic -fno-pie -fno-stack-protector -fno-builtin -Isrc -T linker.ld -nostdlib -nostartfiles -Wl,--gc-sections build/crt0.o build/assets.o build/gfx.o build/main.o -lgcc -o build/port.elf
+arm-none-eabi-objcopy -O binary build/port.elf dist/Fortress2BlueArcade.gba.raw
+python3 tools/make_rom.py dist/Fortress2BlueArcade.gba.raw dist/Fortress2BlueArcade.gba
+ROM 2097152 bytes (2048 KiB), header checksum 6B, title F2BLUEARCADE
+-rw-r--r--@ 1 youk_kim  staff  2097152 Dec 27 11:25 dist/Fortress2BlueArcade.gba

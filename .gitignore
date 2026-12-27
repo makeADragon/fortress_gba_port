@@ -1,0 +1,20 @@
+# macOS / local session metadata
+.DS_Store
+.ptc-repl-*
+
+# Original, user-supplied application bundle and archive (not part of the GBA port)
+Fortress2 Blue Arcade.app/
+fortress2_blue_arcade_macos.zip
+
+# Reverse-engineering scratch space and generated intermediates
+analysis/
+build/
+__pycache__/
+*.o
+*.pyc
+*.raw
+*.ppm
+*.sav
+
+# Native host-only test harness (source is tracked in tools/mgba_run.c)
+tools/bin/

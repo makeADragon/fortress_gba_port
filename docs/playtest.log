@@ -1,0 +1,51 @@
+title -> select {'state': 1, 'phase': 0, 'turn': 0, 'paused': 0}
+battle reached {'state': 3, 'phase': 0, 'turn': 0, 'paused': 0}
+pause/resume OK
+ROUND 1: wind +6, angle 45, power 65, fuel 34, HP me 97/97 rival 108/108; solution (2, 45, 55, 74, 16)
+  player shot detonated at animation tick 75, rival HP 108 -> 66
+  COM shot detonated at tick 81, player HP -> 65, rival HP 66
+  after COM: {'state': 3, 'turn': 0, 'phase': 0} ME HP 65 COM HP 66 tick 117
+ROUND 2: wind +8, angle 45, power 65, fuel 34, HP me 65/97 rival 66/108; solution (2, 45, 55, 75, 17)
+  player shot detonated at animation tick 76, rival HP 66 -> 24
+  COM shot detonated at tick 42, player HP -> 23, rival HP 24
+  after COM: {'state': 3, 'turn': 0, 'phase': 0} ME HP 23 COM HP 24 tick 78
+ROUND 3: wind +4, angle 45, power 65, fuel 34, HP me 23/97 rival 24/108; solution (2, 45, 55, 74, 16)
+  player shot detonated at animation tick 75, rival HP 24 -> 0
+  after COM: {'state': 4, 'turn': 0, 'phase': 3} ME HP 23 COM HP 0 tick 111
+RESULT state 4 win 1 wins 1
+after B: {'state': 0, 'turn': 0}
+[
+  {
+    "round": 1,
+    "wind": 6,
+    "aim": [
+      45,
+      55
+    ],
+    "rival_hp": 66,
+    "player_hp": 97,
+    "made_hit": true
+  },
+  {
+    "round": 2,
+    "wind": 8,
+    "aim": [
+      45,
+      55
+    ],
+    "rival_hp": 24,
+    "player_hp": 65,
+    "made_hit": true
+  },
+  {
+    "round": 3,
+    "wind": 4,
+    "aim": [
+      45,
+      55
+    ],
+    "rival_hp": 0,
+    "player_hp": 23,
+    "made_hit": true
+  }
+]
